@@ -13,8 +13,8 @@ pretty easy. after writing it, pass it to the compiler with `compilerScriptPath`
                 .build().compile();
 ```
 ### Can I Add Custom Keywords To Compiler?
-Yes, Of course. create a `List<String[]>` and add custom *key-value* to the list as the first element of *String[]* is *key* and the second element is *value*. `String[] keyValue1 = {"KEY","VALUE"}`.   
-Then add the **customPairs** to the Compiler.   
+Yes, Of course. create a `List<String[]>` and add custom *key-value* to the list as the first element of *String[]* is *key* and the second element is *value*. `String[] keyValue1 = {"KEY","VALUE"}`. Then add the **customPairs** to the Compiler.   
+
 **Note**: Remember **CustomPairs** only works if you set a custom **CompilerScript**.
 ```java
         CompileResult compileResult = Compiler.builder()

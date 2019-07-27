@@ -3,7 +3,7 @@ Welcome to the JavaCompileEngine wiki!
 ## Contents Table
 - Compiling
 - Custom Compile
- - CompilerScript
+  - CompilerScript
 - Processing
- - BasicProcessor
- - TimerProcessor
+  - BasicProcessor
+  - TimerProcessor

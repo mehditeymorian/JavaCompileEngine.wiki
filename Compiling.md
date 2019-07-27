@@ -18,10 +18,30 @@ Follow a few simple instructions and it's all good.
         compileResult.getDuration(); // duration that takes to compile the given file
 ```
 `fileLanguage()`, accept String. You can use **Compiler Class Constants** for setting *fileLanguage*. [Languages](https://github.com/MohammadNik/JavaCompileEngine/wiki/Compiling#supported-in-default-compilerscript) that default CompilerScript recognize. \
-**Note**: `fileAddress`, `fileLanguage` are neccessary to compile. it's obvious though 😀 
+**Note**: `fileAddress`, `fileLanguage` are neccessary to compile. it's obvious though 😀 \
+Pretty easy, huh?😎
 
-### Other Attributes
+### Other Attributes (Optional)
+- Parameters
+```java
+        CompileResult compileResult = Compiler.builder()
+                .fileAddress("[FILE-ADDRESS]")
+                .fileLanguage("[FILE-LANGUAGE]")
+                .parameters("[PARAMETERS]") // <-------------------
+                .build().compile();
+```
+- Exceed Time (Need to set `withExceedTime` to `true`. You can set `exceedTimeInMillis` for your desired amount. the default value of the **exceedTimeInMillis** is *5000 MS*.)
+```java
+        CompileResult compileResult = Compiler.builder()
+                .fileAddress("[FILE-ADDRESS]")
+                .fileLanguage("[FILE-LANGUAGE]")
+                .withExceedTime(true)   // <-------------------
+                .exceedTimeInMillis(500)    // <------------------- Unit=Milli Seconds - If you don't set this option, compiler use the default value(5000MS)
+                .build().compile();
+```
 
+## Custom Compile And More Features
+By Writing a **CompilerScript** you can compile any type of file you want. You write the commands and compile says *Yes, Sir!*✅ [Link To Custom Compile](https://github.com/MohammadNik/JavaCompileEngine/wiki/Custom-Compiling)
 
 ### Supported in Default CompilerScript
 - Java

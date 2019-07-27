@@ -2,7 +2,7 @@
 Follow a few simple instructions and it's all good.
 
 ### Things You Should Know First
-- [Default CompilerScript](https://github.com/MohammadNik/JavaCompileEngine/blob/master/src/main/resources/CompilerScript.json) Only works if you saved **languages compilers or interpreters** in Environment Variables.
+- [Default CompilerScript](https://github.com/MohammadNik/JavaCompileEngine/blob/master/src/main/resources/CompilerScript.json) Only works if you saved **languages compilers or interpreters main folder** in Environment Variables.
 - **Parameters** means *Inline Parameters* that you define in CompileTime for the program.
 
 ### How To Use

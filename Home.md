@@ -14,3 +14,6 @@ You use your own **CompilerScript** and KeyValue to compile your file with all d
 
 ### Processing
 If **Custom Compiling** doesn't satisfy you, you can build a Compiler Class from scratch yourself with given classes and tools.
+
+### Tester
+If you ever want to create a programming contest compiler, you need to test competitors codes. so you need an ability to do that. We don't have a specific Class for Testing because of some reasons but JCE is flexible enough to create one.

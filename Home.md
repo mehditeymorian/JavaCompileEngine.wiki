@@ -5,6 +5,7 @@ Welcome to the JavaCompileEngine wiki!
 - [Custom Compiling](https://github.com/MohammadNik/JavaCompileEngine/wiki/Custom-Compiling)
   - [Compiler Script](https://github.com/MohammadNik/JavaCompileEngine/wiki/Compiler-Script)
 - [Processing](https://github.com/MohammadNik/JavaCompileEngine/wiki/Processing)
+- [Tester Compiler](https://github.com/MohammadNik/JavaCompileEngine/wiki/Tester-Compiler)
 
 ### Compiling
 You can use JCE default **CompilerScript** and compile your file with Instant Feedback.

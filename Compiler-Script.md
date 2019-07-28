@@ -1,5 +1,6 @@
 # Compiler Script
-Compiler Script is a set of predefined orders and scripts that **JCE** understands and can compile them. A **CompilerScript** file type is **JSON** and consist of many FileScript. 
+Compiler Script is a set of predefined orders and scripts that **JCE** understands and can compile them. A **CompilerScript** file type is **JSON** and consist of many FileScript.   
+**Note**: The whole **CompilerScript** is a JSON array.   
 
 ### FileScript
 FileScript is a set of proper commands and scripts that is necessary for compiling a file. It consists of attributes that are mentioned below.

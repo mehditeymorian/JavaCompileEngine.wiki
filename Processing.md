@@ -29,8 +29,8 @@ Example
 
 Method | Explanation
 ------ | -----------
-void command(String command, int index) | gives you the command that is currently processing and invoke before starting execution of the command.
-void processResult(String result, int index) | gives you the result of processing that command.
+void command(String, int) | gives you the command that is currently processing and invoke before starting execution of the command.
+void processResult(String, int) | gives you the result of processing that command.
 
 **Note**: `command(String, int)` always invoke before `processResult(String, int)`.   
 **Note**: `index` is the index of the command in the given array(`String[]`) in the constructors.

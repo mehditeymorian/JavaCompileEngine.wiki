@@ -1,7 +1,7 @@
 # Custom Compiling
 What if you want to compile a file that there are not any commands to compile it in CompilerScript. What should you do? 😓
 
-You need to write the CompilerScript yourself😨 and then give it to the JCE. check out [CompilerScript's guide](https://github.com/MohammadNik/JavaCompileEngine/wiki/Compiler-Script) to learn how to write a CompilerScript. it's a piece of cake, I promise.😇
+You need to write the CompilerScript yourself😨 and then give it to the JCE. check out [CompilerScript's guide](https://github.com/mehditeymorian/JavaCompileEngine/wiki/Compiler-Script) to learn how to write a CompilerScript. it's a piece of cake, I promise.😇
 
 ### How to use Our Written CompilerScript?
 pretty easy. after writing it, pass it to the compiler with `compilerScriptPath` attribute.

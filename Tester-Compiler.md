@@ -2,8 +2,8 @@
 If you ever want to create a programming contest compiler, you need to test competitors codes. so you need an ability to do that. We don't have a specific Class for Testing because of some reasons but JCE is flexible enough to create one.🙌
 
 ## Get Started
-first of all, you need to write a Custom CompilerScript([How To Write A CompilerScript](https://github.com/MohammadNik/JavaCompileEngine/wiki/Compiler-Script)).
-I only wrote the script for **java** but you are free to do it for any language. If you need help writing your own script, [fill an issue](https://github.com/MohammadNik/JavaCompileEngine/blob/master/CONTRIBUTING.md).   
+first of all, you need to write a Custom CompilerScript([How To Write A CompilerScript](https://github.com/mehditeymorian/JavaCompileEngine/wiki/Compiler-Script)).
+I only wrote the script for **java** but you are free to do it for any language. If you need help writing your own script, [fill an issue](https://github.com/mehditeymorian/JavaCompileEngine/blob/master/CONTRIBUTING.md).   
 
 Here is the java script for testing
 ```json

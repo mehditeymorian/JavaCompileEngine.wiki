@@ -2,7 +2,7 @@
 Follow a few simple instructions and it's all good.
 
 ### Things You Should Know First
-- [Default CompilerScript](https://github.com/MohammadNik/JavaCompileEngine/blob/master/src/main/resources/CompilerScript.json) Only works if you saved **languages compilers or interpreters main folder** in Environment Variables.
+- [Default CompilerScript](https://github.com/mehditeymorian/JavaCompileEngine/blob/master/src/main/resources/CompilerScript.json) Only works if you saved **languages compilers or interpreters main folder** in Environment Variables.
 - **Parameters** means *Inline Parameters* that you define in CompileTime for the program.
 
 ### How To Use
@@ -17,7 +17,7 @@ Follow a few simple instructions and it's all good.
         compileResult.getCompileState(); // State or ResultType of compile
         compileResult.getDuration(); // duration that takes to compile the given file
 ```
-`fileLanguage()`, accept String. You can use **Compiler Class Constants** for setting *fileLanguage*. [Languages](https://github.com/MohammadNik/JavaCompileEngine/wiki/Compiling#supported-in-default-compilerscript) that default CompilerScript recognize. \
+`fileLanguage()`, accept String. You can use **Compiler Class Constants** for setting *fileLanguage*. [Languages](https://github.com/mehditeymorian/JavaCompileEngine/wiki/Compiling#supported-in-default-compilerscript) that default CompilerScript recognize. \
 **Note**: `fileAddress`, `fileLanguage` are neccessary to compile. it's obvious though 😀 \
 Pretty easy, huh?😎
 
@@ -41,7 +41,7 @@ Pretty easy, huh?😎
 ```
 
 ## Custom Compile And More Features
-By Writing a **CompilerScript** you can compile any type of file you want. You write and order the commands and compile says *Yes, Sir!* ✅ [Link To Custom Compile](https://github.com/MohammadNik/JavaCompileEngine/wiki/Custom-Compiling)
+By Writing a **CompilerScript** you can compile any type of file you want. You write and order the commands and compile says *Yes, Sir!* ✅ [Link To Custom Compile](https://github.com/mehditeymorian/JavaCompileEngine/wiki/Custom-Compiling)
 
 ### Supported in Default CompilerScript
 - Java
